@@ -4,7 +4,7 @@
    ══════════════════════════════════════════════════════ */
 
 const NAME = 'Ariela';
-const BIRTHDAY = { month: 12, day: 5 }; // muaj 1–12, ditë
+const BIRTHDAY = { month: 12, day: 19 }; // muaj 1–12, ditë
 
 const THEME_COLORS = ['#FF9EC4', '#FFD1E3', '#FFE07A', '#D8A7FF', '#FF7FA8'];
 const CONFETTI_COLORS = [...THEME_COLORS, '#ffffff'];
