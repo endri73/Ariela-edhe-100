@@ -3,14 +3,14 @@
    Ndrysho vetëm këtu për datën, emrin ose ngjyrat.
    ══════════════════════════════════════════════════════ */
 
-const NAME = 'Daniel';
+const NAME = 'Ariela';
 const BIRTHDAY = { month: 12, day: 5 }; // muaj 1–12, ditë
 
-const THEME_COLORS = ['#FFD166', '#FF8FA3', '#7BE0C3', '#A78BFA', '#7CC6FF'];
+const THEME_COLORS = ['#FF9EC4', '#FFD1E3', '#FFE07A', '#D8A7FF', '#FF7FA8'];
 const CONFETTI_COLORS = [...THEME_COLORS, '#ffffff'];
 
 const MAX_BALLOONS = 6;
-const BALLOON_COLORS = ['#FF8FA3', '#FFD166', '#7BE0C3', '#A78BFA', '#7CC6FF', '#FFB38A'];
-const STORAGE_KEY = 'danielPopCount';
+const BALLOON_COLORS = ['#FF9EC4', '#FFB7D5', '#FF7FA8', '#FFD1E3', '#D8A7FF', '#FFE07A'];
+const STORAGE_KEY = 'arielaPopCount';
 
 const REDUCE_MOTION = window.matchMedia('(prefers-reduced-motion: reduce)').matches;

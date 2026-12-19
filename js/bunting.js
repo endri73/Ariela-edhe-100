@@ -6,7 +6,7 @@
   const wrap = document.getElementById('bunting');
   if (!wrap) return;
 
-  const letters = (NAME || 'Daniel').toUpperCase().split('');
+  const letters = (NAME || 'Ariela').toUpperCase().split('');
   const W = 900;
   const margin = 90;
   const top = 54;
